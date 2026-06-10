@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@import 'ngx-toastr/toastr';
+@utility container{
+  margin-inline: auto;
+}
+
+
+@theme{
+  --color-primary: #16a34a;
+  --color-secondary: #1011828;
+  --color-danger: #fb2c36;
+}
+
+body{
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
